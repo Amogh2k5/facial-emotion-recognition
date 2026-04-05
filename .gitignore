@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset (VERY IMPORTANT)
+data/fer2013/
+
+# Model weights
+*.pth
+*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
